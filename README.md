@@ -30,7 +30,7 @@ Raw data: [data/observations.csv](data/observations.csv) · Transaction links: [
 | ![](evidence/rayls-3-explorer-tx.png) Explorer: relayer, Value 0, RLS gas share | ![](evidence/zama-3-fhe-operations.png) 72 FHE operations, public | ![](evidence/oasis-3-encrypted-fields.png) Encrypted data and result |
 | | | ![](evidence/oasis-4-events-public.png) Events readable: 12.56 ROSE transfer |
 
-Video walkthrough (44 s): VIDEO_LINK
+Video walkthrough (44 s): https://youtu.be/ct8v6tKhgM0?si=AhEWGwObV_CUcMNO
 
 ## Who can still see it
 
@@ -44,6 +44,6 @@ Video walkthrough (44 s): VIDEO_LINK
 Permissioned EVM chains (ZKsync Prividium, Paladin on Besu, Rayls sovereign chains) keep data with the operator, so there is no public explorer to test. See [SOURCES.md](SOURCES.md).
 
 ## Write-up
-Medium article: ARTICLE_LINK
+Medium article: https://medium.com/@vigneshwaradla/which-evm-chains-offer-confidential-transactions-for-institutions-b7726b20276d
 
 Author: [@vigneshwar_009](https://x.com/vigneshwar_009). Recordings are my own. Ads on third-party explorers were cropped out. Nothing was signed on Ethereum or Sapphire.
